@@ -1,0 +1,41 @@
+.traductor-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #080808;
+}
+
+.traductor-box {
+  width: 90%;
+  max-width: 400px;
+  padding: 30px 20px;
+  color: #000000;
+  background-color: #a8dadc; /* Fondo acuario claro */
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #999;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  color: #000000; /* Texto negro */
+}
+
+.botones-row {
+  margin-bottom: 20px;
+}
+
+.resultado-text {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #000000;
+}

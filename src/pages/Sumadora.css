@@ -1,0 +1,66 @@
+/* Contenedor centrado */
+.sumadora-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #0a0a0a;
+  box-sizing: border-box;
+}
+
+/* Caja centrada con fondo acuario claro */
+.sumadora-box {
+  width: 90%;
+  max-width: 400px;
+  padding: 30px 25px;
+  color: #000000;
+  background-color: #a8dadc; /* Acuario claro */
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Título principal */
+.sumadora-titulo {
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+  color: #222;
+}
+
+/* Labels de los inputs */
+.input-label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #1d3557;
+}
+
+/* Campos de input  */
+.input-field {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #0e0c0c;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  color: #000000; 
+}
+
+/* Botón  */
+.resultado-col {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Resultado */
+.resultado-text {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #333333;
+  margin-top: 15px;
+}
